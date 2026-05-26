@@ -1,0 +1,4 @@
+git init    -  (git initialize)
+git add     - from local area to staging area
+git commit  - from staging area to remot area for preparation
+git push  -   remote me push kr dega
